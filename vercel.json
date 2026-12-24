@@ -6,9 +6,9 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "www.singhhomestay.in" }],
-      "destination": "https://singhhomestay.in/:path*",
+      "destination": "https://singhhomestay.in/$1",
       "permanent": true
     },
     { "source": "/index.html", "destination": "/", "permanent": true },
